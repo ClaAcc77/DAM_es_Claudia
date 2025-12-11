@@ -13,6 +13,7 @@ public class Player1Movement : MonoBehaviour
     float verticalMovement = 0f;
     float MaxUpRange = 3.13f;
     float MaxDownRange = -3.13f;
+    float prova;
   
     public Rigidbody2D bodyPlayer;
 
